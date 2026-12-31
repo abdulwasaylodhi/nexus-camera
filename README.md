@@ -17,7 +17,7 @@ Nexus Camera is a free, open source SketchUp extension written in plain Ruby. It
 
 ## Install
 
-Get the packaged extension from the [SketchUcation page](https://community.sketchucation.com/topic/165017/plugin-nexus-camera-path-orbits-match-cuts-and-a-to-b-camera-moves.), then in SketchUp open **Extension Manager > Install Extension** and pick the `.rbz` file.
+Download the `.rbz` file from the [latest release](https://github.com/abdulwasaylodhi/nexus-camera/releases/latest) (also on [SketchUcation](https://community.sketchucation.com/topic/165017/plugin-nexus-camera-path-orbits-match-cuts-and-a-to-b-camera-moves.)), then in SketchUp open **Extension Manager > Install Extension** and pick it.
 
 To install from source, copy the contents of `src/` into your SketchUp `Plugins` folder and restart SketchUp. On Windows that folder is:
 
